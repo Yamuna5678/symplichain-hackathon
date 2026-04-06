@@ -1,0 +1,21 @@
+name: Deploy to Staging
+
+on:
+  push:
+    branches:
+      - staging
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Build Frontend
+        run: |
+          echo "Building frontend..."
+
+      - name: Deploy
+        run: |
+          echo "Deploying to staging..."
